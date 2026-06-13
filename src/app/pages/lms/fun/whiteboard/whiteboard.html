@@ -1,0 +1,22 @@
+<h3 class="title">Interactive Whiteboard</h3>
+
+<canvas
+  #canvas
+  (mousedown)="startDraw($event)"
+  (mousemove)="draw($event)"
+  (mouseup)="stopDraw()"
+  (mouseleave)="stopDraw()"
+></canvas>
+
+<div class="actions">
+  <button (click)="clear()">Clear</button>
+  <button (click)="savePDF()">Save as PDF</button>
+  <button (click)="openMail()">Send by email</button>
+</div>
+
+<app-mail-popup
+  *ngIf="showPopup"
+  (sendMail)="send($event)"
+  (cancel)="close()"
+></app-mail-popup>
+

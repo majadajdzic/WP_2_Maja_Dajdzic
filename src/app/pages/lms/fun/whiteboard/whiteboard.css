@@ -1,0 +1,39 @@
+.title {
+  text-align: center;
+  color: var(--theme-color);
+  margin-bottom: 24px;
+  font-size: 2rem;
+}
+
+canvas {
+  display: block;
+  margin: 0 auto;
+  width: min(720px, 100%);
+  max-width: 760px;
+  height: 420px;
+  border: 2px solid rgba(146, 146, 206, 0.3);
+  border-radius: 24px;
+  background: white;
+  box-shadow: 0 24px 40px rgba(98, 79, 146, 0.1);
+  cursor: crosshair;
+}
+
+.actions {
+  margin-top: 22px;
+  text-align: center;
+}
+
+.actions button {
+  background: linear-gradient(135deg, var(--theme-color), var(--theme-soft));
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  margin: 8px 6px;
+  border-radius: 18px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.actions button:hover {
+  opacity: 0.95;
+}

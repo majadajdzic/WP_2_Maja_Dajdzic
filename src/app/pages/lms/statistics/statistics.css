@@ -1,0 +1,76 @@
+ 
+h2 {
+  color: var(--theme-color);
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+ 
+p strong {
+  color: var(--theme-accent);
+}
+
+ 
+select {
+  border: 1px solid var(--theme-border);
+  padding: 10px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.96);
+}
+
+ 
+table {
+  width: 100%;
+  margin-top: 24px;
+  border-collapse: collapse;
+  border: 1px solid var(--theme-border);
+  background: var(--theme-surface);
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+ 
+th {
+  color: var(--theme-color);
+  border-bottom: 1px solid var(--theme-border);
+  padding: 14px;
+  background: rgba(245, 169, 208, 0.12);
+}
+
+ 
+td {
+  border-bottom: 1px solid rgba(146, 146, 206, 0.14);
+  padding: 12px 14px;
+  text-align: center;
+}
+
+ 
+td button {
+  background: linear-gradient(135deg, var(--theme-color), var(--theme-soft));
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin: 2px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+ 
+td button:hover {
+  opacity: 0.92;
+}
+
+ 
+td input {
+  border: 1px solid var(--theme-border);
+  padding: 8px;
+  width: 80%;
+  border-radius: 12px;
+}
+
+ 
+canvas {
+  max-width: 600px;
+  margin: 40px auto;
+  display: block;
+}

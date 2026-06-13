@@ -1,0 +1,17 @@
+<h3 class="title">Visual Board</h3>
+
+<div class="input-area">
+  <input
+    [(ngModel)]="newNote"
+    placeholder="Enter note..."
+  >
+  <button (click)="addNote()">Add</button>
+</div>
+
+<div class="board">
+  <div class="note" *ngFor="let n of notes; let i = index">
+    {{ n }}
+    <button class="delete" (click)="remove(i)">✕</button>
+  </div>
+</div>
+

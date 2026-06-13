@@ -1,0 +1,25 @@
+<nav class="navbar">
+
+  <a routerLink="/lms/profile">VIEW PROFIL</a>
+  <div class="dropdown">
+  <button class="dropbtn">
+    STUDENT FUN ZONE
+  </button>
+
+  <div class="dropdown-content">
+    <a routerLink="/lms/fun/bingo">Bingo</a>
+    <a routerLink="/lms/fun/quiz">Quiz</a>
+    <a routerLink="/lms/fun/whiteboard">Interactive Whiteboard</a>
+    <a routerLink="/lms/fun/visual-board">Visual Board</a>
+    <a routerLink="/lms/fun/kanban">Kanban Board</a>
+  </div>
+</div>
+
+
+  <a routerLink="/lms/trackers">MY TRACKERS</a>
+  <a routerLink="/lms/statistics">STATISTICS</a>
+
+  <button (click)="logout()">Logout</button>
+
+</nav>
+

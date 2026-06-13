@@ -1,0 +1,128 @@
+<div class="contact">
+
+  <h1 class="title">Kontakt</h1>
+
+  <div class="columns">
+
+    
+    <div class="left">
+
+      <p class="theme">
+        Kulina bana br. 2 (Skver)<br>
+        Tuzla<br>
+        75000<br>
+        Bosna i Hercegovina
+      </p>
+
+      <p class="theme">
+        +387 35 258 454
+      </p>
+
+      <p class="normal">
+        Kontaktirati nas možete i putem e-maila
+      </p>
+
+      <p>
+        <a href="mailto:info@ipi-akademija.ba">info@ipi-akademija.ba</a><br>
+        <a href="mailto:studentska@ipi-akademija.ba">studentska@ipi-akademija.ba</a>
+      </p>
+
+      <p class="theme">
+        Radno vrijeme: 08:00 - 21:00 h
+      </p>
+
+    </div>
+
+    
+    <div class="right">
+
+      <p class="theme">
+        Direktor
+      </p>
+
+      <p class="theme">
+        Dr. sc. Anida Zahirović Suhonjić<br>
+        <a href="mailto:direktor@ipi-akademija.ba">direktor@ipi-akademija.ba</a>
+      </p>
+
+      <br>
+
+      <p class="theme">
+        Služba za studentska pitanja
+      </p>
+
+      <p class="normal">
+        Emina Šarić, dipl.oec.<br>
+        <span class="normal">Šef studentske službe</span><br>
+        <a href="mailto:studentska@ipi-akademija.ba">studentska@ipi-akademija.ba</a><br>
+        + 387 35 258 454
+      </p>
+
+      <br>
+
+      <p class="theme">
+        Biblioteka
+      </p>
+
+      <p class="normal">
+        Indira Hadžić, Knjižnjičar<br>
+        <a href="mailto:info@ipi-akademija.ba">info@ipi-akademija.ba</a>
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="contact-cards">
+    <div class="card">
+      <h3>Brza podrška</h3>
+      <p>Direktan kontakt za akademska i studentska pitanja.</p>
+      <p><strong>+387 35 258 454</strong></p>
+    </div>
+    <div class="card">
+      <h3>Radno vrijeme</h3>
+      <p>Radimo svaki dan od 08:00 do 21:00.</p>
+      <p><strong>Škver, Tuzla</strong></p>
+    </div>
+    <div class="card">
+      <h3>Online upiti</h3>
+      <p>Pošaljite nam poruku s pitanjem i dobit ćete odgovor do 24h.</p>
+    </div>
+  </div>
+
+  <div class="message-panel">
+    <h2>Pošaljite upit</h2>
+    <form (ngSubmit)="sendMessage()">
+      <label for="name">Ime i prezime</label>
+      <input id="name" name="name" [(ngModel)]="name" placeholder="Unesite vaše ime" />
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" [(ngModel)]="email" placeholder="Unesite email adresu" />
+
+      <label for="message">Poruka</label>
+      <textarea id="message" name="message" rows="5" [(ngModel)]="message" placeholder="Napišite pitanje ili poruku"></textarea>
+
+      <button type="submit" [disabled]="submitted">Pošalji poruku</button>
+    </form>
+  </div>
+
+  <div class="map-section">
+    <h3>Lokacija IPI Akademija Tuzla</h3>
+    <p class="map-coords">
+      GPS: 44.5371° N, 18.6758° E
+    </p>
+    <div class="map-wrapper">
+      <iframe
+        title="IPI Akademija Tuzla"
+        src="https://maps.google.com/maps?q=IPI%20Akademija%20Tuzla&t=&z=15&ie=UTF8&iwloc=&output=embed"
+        allowfullscreen
+        loading="lazy"
+      ></iframe>
+    </div>
+    <p class="map-link">
+      <a href="https://www.google.com/maps/search/?api=1&query=IPI%20Akademija%20Tuzla" target="_blank" rel="noreferrer">
+        Otvori u Google mapama
+      </a>
+    </p>
+  </div>
+

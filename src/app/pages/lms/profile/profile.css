@@ -1,0 +1,20 @@
+.welcome {
+  text-align: center;
+  color: var(--theme-color);
+  margin-top: 40px;
+  font-size: 2.2rem;
+  font-weight: bold;
+}
+.welcome-text {
+  max-width: 680px;
+  margin: 18px auto 0;
+  padding: 24px 20px;
+  text-align: center;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #564f74;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid var(--theme-border);
+  border-radius: 24px;
+  box-shadow: 0 20px 35px rgba(99, 80, 146, 0.08);
+}

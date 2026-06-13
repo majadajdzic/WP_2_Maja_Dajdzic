@@ -1,0 +1,16 @@
+<div class="about">
+
+  <h1 class="title">Raspored kurseva</h1>
+
+  <div class="schedule">
+
+    <div class="card" *ngFor="let item of schedule">
+      <h3 class="course">{{ item.course }}</h3>
+      <p><span class="label">Dan:</span> {{ item.day }}</p>
+      <p><span class="label">Vrijeme:</span> {{ item.time }}</p>
+    </div>
+
+  </div>
+
+</div>
+

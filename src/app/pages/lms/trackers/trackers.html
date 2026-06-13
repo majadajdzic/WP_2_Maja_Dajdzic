@@ -1,0 +1,96 @@
+<div class="tracker-header">
+  <div>
+    <h2>Trackeri</h2>
+    <p class="tracker-intro">
+      Odaberite aktivnost, unesite datum i svoj podatak. Sve se čuva brzo i lako.
+    </p>
+  </div>
+</div>
+
+ 
+<div *ngIf="!activeTracker" class="tracker-grid">
+  <button
+    *ngFor="let t of trackers"
+    (click)="openTracker(t)"
+    class="tracker-card"
+    type="button"
+  >
+    {{ t }}
+  </button>
+</div>
+
+ 
+<div *ngIf="activeTracker" class="tracker-box">
+  <div class="tracker-box-header">
+    <div>
+      <span class="tracker-badge">Tracker</span>
+      <h3>{{ activeTracker }}</h3>
+    </div>
+    <button type="button" class="close-btn" (click)="cancel()">Back</button>
+  </div>
+
+  <label>
+    Date
+    <input type="date" [(ngModel)]="date" />
+  </label>
+
+  <div *ngIf="isNumberTracker()">
+    <label *ngIf="activeTracker === 'Sleep tracker'">
+      Sleep duration
+      <input type="number" step="0.1" [(ngModel)]="numberValue" placeholder="Hours slept" />
+    </label>
+
+    <label *ngIf="activeTracker === 'Study planner'">
+      Study time
+      <input type="number" step="0.1" [(ngModel)]="numberValue" placeholder="Hours studied" />
+    </label>
+
+    <label *ngIf="activeTracker === 'Task planner'">
+      Completed tasks
+      <input type="number" step="0.1" [(ngModel)]="numberValue" placeholder="Number of tasks" />
+    </label>
+
+    <label *ngIf="activeTracker === 'Meal planner'">
+      Food intake
+      <input type="number" step="0.1" [(ngModel)]="numberValue" placeholder="Calories" />
+    </label>
+
+    <label *ngIf="activeTracker === 'Water intake'">
+      Water consumption
+      <input type="number" step="0.1" [(ngModel)]="numberValue" placeholder="Liters" />
+    </label>
+
+    <label *ngIf="activeTracker === 'Finance tracker'">
+      Income
+      <input type="number" step="0.1" [(ngModel)]="numberValue" placeholder="Amount earned" />
+    </label>
+  </div>
+
+  <div *ngIf="!isNumberTracker()">
+    <label *ngIf="activeTracker === 'Fitness planner'">
+      Workout
+      <select [(ngModel)]="selectValue">
+        <option value="">Choose exercise</option>
+        <option *ngFor="let f of fitnessOptions" [value]="f">
+          {{ f }}
+        </option>
+      </select>
+    </label>
+
+    <label *ngIf="activeTracker === 'Mood tracker'">
+      Today I feel
+      <select [(ngModel)]="selectValue">
+        <option value="">Choose mood</option>
+        <option *ngFor="let m of moodOptions" [value]="m">
+          {{ m }}
+        </option>
+      </select>
+    </label>
+  </div>
+
+  <div class="actions">
+    <button type="button" class="primary" (click)="save()">Save</button>
+    <button type="button" class="secondary" (click)="cancel()">Cancel</button>
+  </div>
+</div>
+

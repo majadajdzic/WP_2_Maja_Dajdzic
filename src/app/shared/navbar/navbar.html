@@ -1,0 +1,19 @@
+<nav class="navbar">
+
+  <a routerLink="/">O KURSEVIMA</a>
+  <a routerLink="/tasks">POPIS KURSEVA</a>
+  <a routerLink="/about">RASPORED KURSEVA</a>
+  <a routerLink="/contact">KONTAKT</a>
+
+  
+  <ng-container *ngIf="auth.loggedIn$ | async; else guest">
+    <button (click)="auth.logout()">Logout</button>
+  </ng-container>
+
+  
+  <ng-template #guest>
+    <a routerLink="/auth">LOGIN / REGISTER</a>
+  </ng-template>
+
+</nav>
+

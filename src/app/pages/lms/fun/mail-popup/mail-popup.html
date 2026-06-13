@@ -1,0 +1,15 @@
+<div class="popup">
+  <h3>Send by email</h3>
+
+  <input
+    type="email"
+    [(ngModel)]="email"
+    placeholder="Enter email"
+  >
+
+  <div class="actions">
+    <button (click)="send()">Send</button>
+    <button (click)="close()">Cancel</button>
+  </div>
+</div>
+

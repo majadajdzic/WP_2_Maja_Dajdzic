@@ -1,0 +1,17 @@
+<div class="global-decor">
+  <span class="bubble bubble-1"></span>
+  <span class="bubble bubble-2"></span>
+  <span class="bubble bubble-3"></span>
+  <span class="bubble bubble-4"></span>
+</div>
+<div class="app-root-content">
+<ng-container *ngIf="!isLms()">
+  <app-navbar></app-navbar>
+  <app-header></app-header>
+</ng-container>
+
+<router-outlet></router-outlet>
+
+</div>
+
+

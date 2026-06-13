@@ -1,0 +1,21 @@
+<div class="header">
+  <img
+    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7H4zcd-uwZONKwVlAurlkhYu_9Bve22BRzw&s"
+    alt="IPIA Tuzla"
+  />
+  <span>
+    Internacionalna poslovno-informaciona akademija Tuzla
+  </span>
+  <div class="theme-picker">
+    <span>Izaberi temu:</span>
+    <div class="theme-buttons">
+      <button
+        *ngFor="let choice of themesList"
+        [class.active]="choice === theme"
+        (click)="changeTheme(choice)">
+        {{ choice | titlecase }}
+      </button>
+    </div>
+  </div>
+</div>
+

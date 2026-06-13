@@ -1,0 +1,37 @@
+<h3 class="title">Kanban Board</h3>
+
+<div class="input-area">
+  <input
+    [(ngModel)]="newTask"
+    placeholder="New task..."
+  >
+  <button (click)="addTask()">Add</button>
+</div>
+
+<div class="kanban">
+
+  <div class="column">
+    <h4>To Do</h4>
+    <div class="card" *ngFor="let t of todo">
+      {{ t }}
+      <button (click)="move(t, todo, progress)">→</button>
+    </div>
+  </div>
+
+  <div class="column">
+    <h4>In Progress</h4>
+    <div class="card" *ngFor="let t of progress">
+      {{ t }}
+      <button (click)="move(t, progress, done)">→</button>
+    </div>
+  </div>
+
+  <div class="column">
+    <h4>Done</h4>
+    <div class="card" *ngFor="let t of done">
+      {{ t }}
+    </div>
+  </div>
+
+</div>
+

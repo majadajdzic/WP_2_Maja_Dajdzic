@@ -1,0 +1,19 @@
+.lms-content {
+  text-align: center;
+  margin: 40px auto;
+  padding: 28px 20px 40px;
+  max-width: 1180px;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+  background: var(--theme-surface-soft);
+  border: 1px solid var(--theme-border);
+}
+
+.lms-content > * {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.lms-content > *:hover {
+  transform: translateY(-2px);
+}

@@ -1,0 +1,56 @@
+<h2>Statistics</h2>
+
+<p><strong>User:</strong> {{ email }}</p>
+
+<label>
+  Select tracker:
+  <select [(ngModel)]="selectedTracker" (change)="loadData()">
+    <option value="">-- select --</option>
+    <option *ngFor="let t of trackers" [value]="t">
+      {{ t }}
+    </option>
+  </select>
+</label>
+
+ 
+<canvas id="chart"></canvas>
+
+ 
+<p *ngIf="loading">Loading data...</p>
+
+
+ 
+<table *ngIf="selectedTracker">
+
+  <tr>
+    <th>Date</th>
+    <th>Value</th>
+    <th>Actions</th>
+  </tr>
+
+  <tr *ngFor="let r of records">
+    <td>{{ r.date }}</td>
+
+    <td *ngIf="editId !== r.id">
+      {{ r.value }}
+    </td>
+
+    <td *ngIf="editId === r.id">
+      <input [(ngModel)]="editValue">
+    </td>
+
+    <td>
+      <button *ngIf="editId !== r.id" (click)="startEdit(r)">Edit</button>
+      <button *ngIf="editId === r.id" (click)="saveEdit(r)">Save</button>
+      <button (click)="deleteRecord(r.id)">Delete</button>
+    </td>
+  </tr>
+</table>
+
+ 
+<p *ngIf="selectedTracker && !loading && records.length === 0">
+  No records for selected tracker.
+</p>
+
+
+

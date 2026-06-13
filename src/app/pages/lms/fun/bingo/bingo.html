@@ -1,0 +1,22 @@
+<h3 class="title">Bingo</h3>
+
+<div class="bingo-grid">
+  <div
+    class="cell"
+    *ngFor="let cell of numbers"
+    [class.selected]="cell.selected"
+    (click)="toggle(cell)"
+  >
+    {{ cell.value }}
+  </div>
+</div>
+
+<p *ngIf="win" class="win-message">
+  🎉 You win! Bingo completed!
+</p>
+
+<div class="actions">
+  <button (click)="reset()">Reset Bingo</button>
+</div>
+
+
